@@ -1,7 +1,0 @@
-account_id : "241661649576"
-tier :  "dev-plat"
-provider_account : "symphony-aws-dev-platform"
-bg : ""
-env: "dev-plat"
-environment: "dev-plat"
-assume: "false"
